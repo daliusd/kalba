@@ -98,7 +98,9 @@ export default function App() {
         <p className="kicker">
           <a href="https://ffff.lt">ffff.lt</a> / kalba
         </p>
-        <h1>Kalba</h1>
+        <h1>
+          Ka<span className="tilde">l</span>ba
+        </h1>
         <p className="lede">
           Įklijuokite lietuvišką tekstą, patikrinkite kirčius ir paverskite jį garsu. Viskas vyksta jūsų naršyklėje:
           tekstas niekur nesiunčiamas.

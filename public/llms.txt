@@ -1,0 +1,12 @@
+# Kalba
+
+> Lithuanian stress marking and text-to-speech that runs entirely in the visitor's browser, by Dalius Dobravolskas. Paste a Lithuanian text, get it stress-marked by kirtis, correct any word by choosing among its possible stresses, and turn it into speech with the open SAU voice. The text is never sent anywhere. The site is in Lithuanian.
+
+The page is rendered with JavaScript, so fetching it without running it returns little more than the title and description. There is no API. The speech is synthetic (AI-generated).
+
+## Links
+
+- [Kalba](https://kalba.ffff.lt/): the tool.
+- [Source code](https://github.com/daliusd/kalba): GitHub repository, GPL-3.0.
+- [SAU voice](https://huggingface.co/daliusd/lt_LT-sau-medium): the Lithuanian Piper voice it speaks with.
+- [ffff.lt](https://ffff.lt/): the author's website.

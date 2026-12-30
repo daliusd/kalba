@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /up/
+
+Sitemap: https://kalba.ffff.lt/sitemap.xml

@@ -1,0 +1,10 @@
+node_modules
+dist
+.build
+.venv
+__pycache__
+/models/
+/public/pyodide/
+/public/ort/
+/public/python.tar
+/public/models
